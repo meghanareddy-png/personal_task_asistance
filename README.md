@@ -1,5 +1,7 @@
 # Personal Task Assistance
 
+**Live App:** [Open Personal Task Assistance](https://personaltaskasistance-hd5ffm7efetmgnbk8tzixp.streamlit.app/)
+
 An AI-powered, security-first personal productivity web application built with **Python**, **Streamlit**, **SQLite**, **Argon2**, **Google Gemini API**, **LangChain**, and **Google Calendar API**.
 
 **Core Safety Principle:** Every task or calendar creation, update, or deletion requires **explicit, unexpired user confirmation** (`Confirm` or `Cancel`) backed by SQLite persistence, payload integrity hashing, RBAC authorization, and user data isolation.
