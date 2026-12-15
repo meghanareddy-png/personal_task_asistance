@@ -1,0 +1,18 @@
+# Virtual environment
+.venv/
+venv/
+
+# Secrets & OAuth credentials (NEVER commit these!)
+.env
+credentials.json
+token.json
+
+# Local database files
+data/
+*.db
+*.sqlite
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/

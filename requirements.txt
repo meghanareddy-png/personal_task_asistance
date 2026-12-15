@@ -1,0 +1,11 @@
+streamlit
+python-dotenv
+argon2-cffi
+google-genai
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+langchain
+langchain-google-genai
+pydantic
+pytest
